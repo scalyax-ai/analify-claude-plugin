@@ -1,7 +1,7 @@
 {
   "name": "analify",
   "displayName": "Analify",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "Ask what your ecommerce store actually made. Analify connects your Shopify, Meta, TikTok, Google Ads, Snapchat and courier data to Claude and answers with Blended Profit (revenue minus ad spend, shipping, product costs and returns), from your own Business Brain. Reads by default; changes only after you approve.",
   "author": {
     "name": "Scalyax",
@@ -21,7 +21,7 @@
     "profit",
     "business-brain"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://analify-ai.readme.io/docs/mcp",
   "supportUrl": "https://analify.scalyax.ai/en/contact",
   "privacyPolicyUrl": "https://analify.scalyax.ai/en/privacy",
