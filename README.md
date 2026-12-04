@@ -1,4 +1,4 @@
-![Analify](./icon.png)
+![Analify](./.claude-plugin/icon.png)
 
 # Analify
 
