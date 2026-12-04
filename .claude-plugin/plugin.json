@@ -1,8 +1,8 @@
 {
   "name": "analify",
   "displayName": "Analify",
-  "version": "3.0.2",
-  "description": "Ecommerce analytics for Shopify, Meta Ads, TikTok Ads, Google Ads and Snapchat Ads inside Claude. Ask what your store actually made after ad spend, shipping, product costs and returns (Blended Profit), see which ads lose money, and browse competitor ads with the Ads Spy add-on. Reads by default; changes only after you approve.",
+  "version": "3.0.3",
+  "description": "Ecommerce analytics for Shopify, Meta Ads (Facebook Ads), TikTok Ads, Google Ads and Snapchat Ads inside Claude. Ask what your store actually made after ad spend, shipping, product costs and returns (Blended Profit), see which ads lose money, and browse competitor ads from the ad library with the Ads Spy add-on. Reads by default; changes only after you approve.",
   "author": {
     "name": "Scalyax",
     "email": "analify@scalyax.ai",
