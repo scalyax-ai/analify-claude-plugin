@@ -14,4 +14,4 @@ disable-model-invocation: true
    - "Connected: …" (platforms and how many ad accounts).
    - "Missing: …" with what each gap means, for example "No store connected, so I can't see orders or real profit yet" or "Meta disconnected, reconnect it in Analify".
    - Two or three things Claude can do now with what is connected, such as yesterday's real profit or a Meta and TikTok spend check.
-5. If anything is missing, give the link https://analify.scalyax.ai → Settings → Integrations, and suggest running `/analify:connect` again afterwards.
+5. If anything is missing, tell them to open the Analify web app and go to Settings → Integrations, and suggest running `/analify:connect` again afterwards.
