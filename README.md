@@ -13,7 +13,7 @@ Ask Claude what your ecommerce store actually made. Analify connects your store,
 
 ## Get started
 
-1. Create an Analify account and connect your store and ad accounts: https://analify.scalyax.ai
+1. Create an Analify account and connect your store and ad accounts: https://www.analify.ai
 2. Install this plugin in Claude.
 3. Run `/analify:connect`. Claude asks you to sign in to Analify (run `/mcp` → **analify** → **Authenticate**), then shows what's connected and what's missing.
 
@@ -43,7 +43,7 @@ The plugin adds one connection, the Analify MCP server at `https://analify-mcp.s
 - Claude sees only the Analify workspace you sign in to, and only what your role in it allows.
 - Reads are on by default. Changes need **Allow changes** at sign-in and your approval of each action.
 - Remove the connection any time in Analify (Settings → AI connections) or with `/mcp`.
-- Privacy policy: https://analify.scalyax.ai/en/privacy · Terms: https://analify.scalyax.ai/en/terms
+- Privacy policy: https://www.analify.ai/privacy · Terms: https://www.analify.ai/terms
 
 ## Troubleshooting
 
@@ -53,7 +53,7 @@ The plugin adds one connection, the Analify MCP server at `https://analify-mcp.s
 
 ## Support
 
-https://analify.scalyax.ai/en/contact · analify@scalyax.ai
+https://www.analify.ai/contact · analify@scalyax.ai
 
 ## License
 
