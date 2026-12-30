@@ -36,7 +36,7 @@ One skill works in the background: it answers questions about your store's numbe
 
 ## How it connects
 
-The plugin adds one connection, the Analify MCP server at `https://analify-mcp.scalyax.ai/`, signed in with your Analify account (OAuth). Nothing runs on your computer. Learn more: https://analify-ai.readme.io/docs/mcp
+The plugin adds one connection, the Analify MCP server at `https://mcp.analify.ai/`, signed in with your Analify account (OAuth). Nothing runs on your computer. Learn more: https://analify-ai.readme.io/docs/mcp
 
 ## Data and permissions
 
