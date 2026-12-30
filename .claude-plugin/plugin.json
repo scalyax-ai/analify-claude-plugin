@@ -1,12 +1,12 @@
 {
   "name": "analify",
   "displayName": "Analify AI",
-  "version": "3.0.9",
+  "version": "3.0.10",
   "description": "Ecommerce analytics for Shopify, Meta Ads (Facebook Ads), TikTok Ads, Google Ads and Snapchat Ads inside Claude. Ask what your store actually made after ad spend, shipping, product costs and returns (Blended Profit), see which ads lose money, and browse competitor ads from the ad library with the Ads Spy add-on. Reads by default; changes only after you approve.",
   "author": {
     "name": "Scalyax",
     "email": "analify@scalyax.ai",
-    "url": "https://www.analify.ai"
+    "url": "https://analify.scalyax.ai"
   },
   "homepage": "https://analify-ai.readme.io/docs/mcp",
   "repository": "https://github.com/scalyax-ai/analify-claude-plugin",
