@@ -2,7 +2,7 @@
   "mcpServers": {
     "analify": {
       "type": "http",
-      "url": "https://mcp.analify.ai/"
+      "url": "https://analify-mcp.scalyax.ai/"
     }
   }
 }
